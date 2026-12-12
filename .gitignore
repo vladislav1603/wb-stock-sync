@@ -1,0 +1,14 @@
+.env
+*.log
+__pycache__/
+*.pyc
+.pytest_cache/
+/.vs/wb-stock-sync/FileContentIndex/935bdfe7-1c3b-4800-b2c6-fe920e150b43.vsidx
+/.vs/wb-stock-sync/FileContentIndex/97f70d34-a9e0-43e1-a64f-6b98bf6596de.vsidx
+/.vs/wb-stock-sync/FileContentIndex/9ac1b7fa-82fa-4819-a829-845094bcefca.vsidx
+/.vs/wb-stock-sync/FileContentIndex/ae180f3b-28fb-4e73-8728-c174f2f8ed83.vsidx
+/.vs/wb-stock-sync/FileContentIndex/f958b97c-4fd4-42e1-bb36-bb4f98ad32a3.vsidx
+/.vs/wb-stock-sync/FileContentIndex/49ae63bf-5474-4cce-bb01-109280c0515e.vsidx
+/.vs/wb-stock-sync/FileContentIndex/d082c4aa-e7c0-4a29-a8e0-5f1db387077c.vsidx
+/.vs/wb-stock-sync/FileContentIndex/91550a48-773e-4631-a21f-55b3134843aa.vsidx
+/.vs/wb-stock-sync/FileContentIndex
